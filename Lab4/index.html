@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CSS-рисунок и анимация</title>
+    <link rel="stylesheet" href="./base.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>CSS-рисунок и анимация</h1>
+      <section class="panel">
+        <h2>Задание 1. Подводная лодка</h2>
+        <div class="subscene" role="img" aria-label="Подводная лодка, нарисованная средствами CSS">
+          <div class="surface"></div>
+          <div class="sub">
+            <div class="mast"></div>
+            <div class="tower"></div>
+            <div class="hull">
+              <div class="port"></div>
+              <div class="port"></div>
+              <div class="port"></div>
+            </div>
+            <div class="tail"></div>
+            <div class="prop"></div>
+          </div>
+          <div class="bubble b1"></div>
+          <div class="bubble b2"></div>
+          <div class="bubble b3"></div>
+          <div class="floor"></div>
+        </div>
+      </section>
+      <section class="panel">
+        <h2>Задание 2. Выстрел из пушки по цели</h2>
+        <p>Нажмите кнопку, чтобы запустить CSS-анимацию.</p>
+        <div class="cannon-scene" id="scene">
+          <div class="ground"></div>
+          <div class="cannon">
+            <div class="barrel"></div>
+            <div class="wheel"></div>
+          </div>
+          <div class="ball"></div>
+          <div class="target"><div></div></div>
+        </div>
+        <button id="fire">Запустить</button>
+      </section>
+    </main>
+    <script>
+      document.querySelector("#fire").addEventListener("click", () => {
+        const s = document.querySelector("#scene");
+        s.classList.remove("fire");
+        void s.offsetWidth;
+        s.classList.add("fire");
+      });
+    </script>
+  </body>
+</html>

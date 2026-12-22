@@ -1,0 +1,29 @@
+body {
+  font:
+    16px/1.5 Arial,
+    sans-serif;
+  margin: 28px;
+  color: #222;
+}
+main {
+  max-width: 740px;
+  margin: auto;
+}
+h1 {
+  font-size: 25px;
+}
+.panel {
+  border-top: 1px solid #aaa;
+  padding: 12px 0 18px;
+}
+p {
+  margin: 0 0 7px;
+}
+a {
+  color: #164b80;
+}
+@media (max-width: 600px) {
+  body {
+    margin: 16px;
+  }
+}

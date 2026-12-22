@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Python — история и обзор</title>
+    <link rel="stylesheet" href="./normalize.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <small>ЛР №1 · Вариант 6</small>
+      <h1>Язык программирования Python</h1>
+      <nav aria-label="Содержание">
+        <h2>Содержание</h2>
+        <ol>
+          <li><a href="#history">История создания</a></li>
+          <li><a href="#overview">Краткий обзор</a></li>
+          <li><a href="#examples">Примеры кода</a></li>
+        </ol>
+      </nav>
+    </header>
+    <main>
+      <article>
+        <section id="history">
+          <h2>История создания</h2>
+          <figure class="left">
+            <img src="./assets/history.png" alt="Хронология развития Python" />
+            <figcaption>Рис. 1. Этапы развития</figcaption>
+          </figure>
+          <p>
+            Python — язык программирования общего назначения, созданный Гвидо ван Россумом. Первая
+            публичная версия вышла в <time datetime="1991">1991 году</time>. Название связано с
+            комедийной группой Monty Python. Язык развивался как средство написания читаемого и
+            выразительного кода.
+          </p>
+          <p>
+            В 2000 году появился Python 2, а в 2008 году — Python 3. Третья версия внесла изменения,
+            включая улучшенную работу с Unicode. В основе языка лежит идея простоты и ясности.
+          </p>
+          <blockquote>Читаемость кода помогает сопровождать программы.</blockquote>
+          <p>
+            <a href="https://www.python.org/about/" target="_blank" rel="noopener"
+              >О языке на официальном сайте</a
+            >.
+          </p>
+        </section>
+        <section id="overview">
+          <h2>Краткий обзор языка</h2>
+          <figure class="right">
+            <img src="./assets/types.png" alt="Примеры типов данных" />
+            <figcaption>Рис. 2. Типы данных</figcaption>
+          </figure>
+          <p>
+            <dfn>Python</dfn> — интерпретируемый высокоуровневый язык с динамической типизацией.
+            Блоки кода задаются отступами; <strong>структура</strong> программы хорошо заметна даже
+            без фигурных скобок. Поддерживаются процедурный, объектно-ориентированный и
+            функциональный подходы.
+          </p>
+          <h3>Особенности</h3>
+          <ul>
+            <li>Понятный синтаксис</li>
+            <li>Большая стандартная библиотека</li>
+            <li>Автоматическое управление памятью</li>
+          </ul>
+          <h3>Применение</h3>
+          <ul class="custom">
+            <li>Анализ данных</li>
+            <li>Автоматизация</li>
+            <li>Веб-разработка</li>
+          </ul>
+          <table>
+            <caption>
+              Основные типы данных
+            </caption>
+            <thead>
+              <tr>
+                <th>Тип</th>
+                <th>Описание</th>
+                <th>Пример</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>int</td>
+                <td>Целое число</td>
+                <td><code>42</code></td>
+              </tr>
+              <tr>
+                <td>str</td>
+                <td>Строка</td>
+                <td><code>"Python"</code></td>
+              </tr>
+              <tr>
+                <td>list</td>
+                <td>Изменяемый список</td>
+                <td><code>[1, 2, 3]</code></td>
+              </tr>
+              <tr>
+                <td>dict</td>
+                <td>Словарь</td>
+                <td><code>{"name": "Alex"}</code></td>
+              </tr>
+            </tbody>
+          </table>
+          <aside>
+            <p>
+              <abbr title="Application Programming Interface">API</abbr> позволяет Python
+              взаимодействовать с внешними сервисами.
+            </p>
+          </aside>
+          <dl>
+            <dt>Интерпретатор</dt>
+            <dd>Средство исполнения программы.</dd>
+            <dt>Модуль</dt>
+            <dd>Файл с повторно используемым кодом.</dd>
+          </dl>
+        </section>
+        <section id="examples">
+          <h2>Примеры кода</h2>
+          <figure class="center">
+            <img src="./assets/workflow.png" alt="Схема исполнения кода" />
+            <figcaption>Рис. 3. Выполнение программы</figcaption>
+          </figure>
+          <p>Пример: функция вычисляет сумму списка. <em>Отступы</em> обозначают тело функции.</p>
+          <pre><code><span class="kw">def</span> total(values):
+    <span class="kw">return</span> sum(values)
+
+numbers = [<span class="num">1</span>, <span class="num">2</span>, <span class="num">3</span>]
+<span class="fn">print</span>(total(numbers)) <span class="comment"># 6</span></code></pre>
+          <p>Запуск: введите <kbd>python example.py</kbd>. Результат: <mark>6</mark>.</p>
+          <details>
+            <summary>Дополнительный пример</summary>
+            <pre><code><span class="kw">for</span> i <span class="kw">in</span> range(<span class="num">3</span>):
+    <span class="fn">print</span>(i)</code></pre>
+          </details>
+          <p>
+            <a href="#history">К началу статьи</a> ·
+            <a href="https://docs.python.org/3/">Документация Python</a>
+          </p>
+        </section>
+      </article>
+      <section>
+        <h2>Использованные теги и CSS-свойства</h2>
+        <p id="tags">
+          html, head, meta, title, link, body, header, small, h1, nav, h2, ol, li, a, main, article,
+          section, figure, img, figcaption, p, time, blockquote, dfn, strong, h3, ul, table,
+          caption, thead, tr, th, tbody, td, code, aside, abbr, dl, dt, dd, em, pre, span, kbd,
+          mark, details, summary, footer.
+        </p>
+        <p>
+          font-family, font-size, font-weight, line-height, color, background, background-color,
+          margin, padding, max-width, width, border, border-radius, box-shadow, text-align,
+          text-decoration, text-decoration-thickness, display, gap, flex-wrap, list-style-image,
+          list-style-position, float, clear, object-fit, height, border-collapse, vertical-align,
+          overflow-x, overflow-wrap, letter-spacing, text-transform, cursor, white-space,
+          box-sizing, min-width, outline, outline-offset, transition, font-style, text-indent,
+          list-style-type, margin-bottom, scroll-behavior, border-left, border-bottom.
+        </p>
+      </section>
+    </main>
+    <footer><small>Ц. М. Дамбиев, УБ25-07Б</small></footer>
+  </body>
+</html>

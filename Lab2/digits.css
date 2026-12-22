@@ -1,0 +1,29 @@
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(100dvh - 16px);
+}
+.screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+.digit {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.digitrow {
+  display: flex;
+  gap: 4px;
+}
+.pixel {
+  width: 24px;
+  height: 24px;
+  background: #225588;
+}
+.off {
+  visibility: hidden;
+}

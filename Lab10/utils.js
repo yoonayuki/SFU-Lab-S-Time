@@ -1,0 +1,3 @@
+export const rub=price=>price===0?'Бесплатно':new Intl.NumberFormat('ru-RU',{style:'currency',currency:'RUB',maximumFractionDigits:0}).format(price);
+export function filterCourses(courses,query,category){const q=query.trim().toLocaleLowerCase('ru');return courses.filter(c=>(category==='Все'||c.category===category)&&[c.title,c.description,c.teacher].some(v=>v.toLocaleLowerCase('ru').includes(q)))}
+export async function request(path,method='GET',body){const res=await fetch('/api/'+path,{method,headers:body?{'Content-Type':'application/json'}:{},credentials:'same-origin',body:body?JSON.stringify(body):undefined});const data=await res.json();if(!res.ok)throw Error(data.error||'Ошибка запроса');return data}

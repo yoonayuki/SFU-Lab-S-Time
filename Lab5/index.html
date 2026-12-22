@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JavaScript: вариант 6</title>
+    <link rel="stylesheet" href="./base.css" />
+  </head>
+  <body>
+    <main>
+      <h1>JavaScript: вариант 6</h1>
+      <section class="panel">
+        <h2>1. Проверка корректности даты без Date</h2>
+        <form id="date">
+          <div class="grid">
+            <label>День<input type="number" name="day" value="29" required /></label
+            ><label>Месяц<input type="number" name="month" value="2" required /></label
+            ><label>Год<input type="number" name="year" value="2024" required /></label>
+          </div>
+          <button>Проверить</button>
+          <pre></pre>
+        </form>
+      </section>
+      <section class="panel">
+        <h2>2А. Сумма между первым и последним элементами, близкими к e</h2>
+        <form id="sum">
+          <label
+            >Массив через пробел<input
+              name="array"
+              value="1 2.71828 3 4 2.71828 9"
+              required /></label
+          ><button>Вычислить</button>
+          <pre></pre>
+        </form>
+      </section>
+      <section class="panel">
+        <h2>2Б. Удаление чисел, сумма цифр целой части которых простая</h2>
+        <form id="filter">
+          <label
+            >Массив через пробел<input
+              name="array"
+              value="12.5 -44 20 19 123.4 7 11"
+              required /></label
+          ><button>Отфильтровать</button>
+          <pre></pre>
+        </form>
+      </section>
+      <section class="panel">
+        <h2>4. Самое длинное слово в предложении</h2>
+        <form id="word">
+          <label
+            >Предложение<input
+              name="sentence"
+              value="Веб-технологии помогают создавать приложения."
+              required /></label
+          ><button>Найти</button>
+          <pre></pre>
+        </form>
+      </section>
+    </main>
+    <script src="./algorithms.js"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>

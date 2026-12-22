@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Форма регистрации абитуриента</title>
+    <link rel="stylesheet" href="./base.css" />
+    <style>
+      fieldset {
+        border: 1px solid #a8a8a8;
+        border-radius: 0;
+        margin: 0 0 16px;
+        padding: 12px;
+      }
+      legend {
+        font-weight: 700;
+        color: #333;
+      }
+      output {
+        display: block;
+        margin: 10px 0;
+      }
+      .invalid {
+        border: 2px solid #b52e45 !important;
+      }
+      .field-error {
+        display: block;
+        color: #9e2537;
+        font-size: 13px;
+      }
+      @media (max-width: 600px) {
+        label:has(input[placeholder]) > span,
+        label:has(textarea[placeholder]) > span {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Форма регистрации абитуриента</h1>
+      <form id="admission" class="panel">
+        <fieldset>
+          <legend>Личные данные</legend>
+          <div class="grid">
+            <label
+              ><span>Фамилия</span
+              ><input
+                name="surname"
+                required
+                placeholder="Фамилия"
+                autocomplete="family-name" /></label
+            ><label
+              ><span>Имя</span
+              ><input name="name" required placeholder="Имя" autocomplete="given-name" /></label
+            ><label><span>Дата рождения</span><input name="birth" type="date" required /></label
+            ><label
+              ><span>Телефон</span
+              ><input name="phone" type="tel" required placeholder="+7 999 123-45-67" /></label
+            ><label
+              ><span>Электронная почта</span
+              ><input name="email" type="email" required placeholder="email@example.ru" /></label
+            ><label
+              ><span>Баллы ЕГЭ</span
+              ><input name="points" type="number" min="0" max="300" required placeholder="0–300"
+            /></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Поступление</legend>
+          <label
+            ><span>Направление</span
+            ><select name="program" required>
+              <option value="">Выберите направление</option>
+              <optgroup label="Бакалавриат">
+                <option>Бизнес-информатика</option>
+                <option>Прикладная информатика</option>
+                <option>Менеджмент</option>
+              </optgroup>
+            </select></label
+          ><label><span>Форма обучения</span></label>
+          <div class="row">
+            <label><input type="radio" name="study" value="Очная" required checked /> Очная</label
+            ><label><input type="radio" name="study" value="Заочная" /> Заочная</label>
+          </div>
+          <label
+            ><span>Комментарий</span
+            ><textarea name="note" rows="3" placeholder="Комментарий"></textarea></label
+          ><label
+            ><input type="checkbox" name="agree" required /> Согласен на обработку учебных
+            данных</label
+          ><output id="result" aria-live="polite"></output>
+          <div class="row">
+            <button type="submit">Отправить заявку</button
+            ><button type="reset" class="secondary">Очистить</button>
+          </div>
+        </fieldset>
+      </form>
+    </main>
+    <script>
+      document.querySelector("form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        document.querySelector("output").textContent = "Форма заполнена.";
+      });
+    </script>
+  </body>
+</html>
